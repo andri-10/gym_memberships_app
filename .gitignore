@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+env/
+
+# Database
+database.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Photos (optional - depends if you want to track them)
+static/photos/*
+!static/photos/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,91 @@
+/* Common styles */
+body {
+    background-color: #ffffff;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #9caae6 0%, #64e2a7 80%);
+}
+
+/* Login page */
+.login-body {
+    background: linear-gradient(135deg, #9caae6 0%, #64e2a7 80%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    max-width: 400px;
+    width: 100%;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header h3 {
+    color: #97a3d6;
+    font-weight: bold;
+}
+
+/* Dashboard */
+.member-card {
+    transition: transform 0.2s;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+}
+
+.status-active {
+    border-left: 5px solid #28a745;
+}
+
+.status-expiring_soon, .status-expires_today {
+    border-left: 5px solid #ffc107;
+    background-color: #fff3cd;
+}
+
+.status-expired {
+    border-left: 5px solid #dc3545;
+    background-color: #f8d7da;
+}
+
+.member-photo {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Add Member page */
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+#video {
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid #667eea;
+    border-radius: 10px;
+}
+
+#canvas {
+    display: none;
+}
+
+.photo-preview {
+    max-width: 400px;
+    border: 2px solid #28a745;
+    border-radius: 10px;
+}
